@@ -1,0 +1,24 @@
+{
+  "name": "oxc-angular-lib-dts-reproduction-repro",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Minimal repro: missing Angular ivy ɵcmp declarations in .d.ts when building a library with tsdown + @oxc-angular/vite",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "@angular/core": "^21.0.0",
+    "@oxc-angular/vite": "^0.0.10",
+    "tsdown": "^0.21.0",
+    "typescript": "^5.8.0"
+  },
+  "peerDependencies": {
+    "@angular/core": "^21.0.0"
+  }
+}
